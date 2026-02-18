@@ -1,0 +1,30 @@
+
+
+Realizza un'app per la gestione dei clienti di una società di giardinaggio.
+L'app deve permettere di:
+- inserire un nuovo cliente
+- visualizzare la lista dei clienti
+- visualizzare i dettagli di un cliente
+- modificare i dati di un cliente
+- eliminare un cliente
+- visualizzare lo storico degli interventi effettuati per un cliente
+- inserire un nuovo intervento per un cliente
+- visualizzare la lista degli interventi effettuati per un cliente
+- visualizzare i dettagli di un intervento
+- modificare i dati di un intervento
+- eliminare un intervento
+
+
+permette di vedere anche la mappa del giardino dell'intervento del cliente.
+
+
+
+
+Realizza un documento di progetto funzionale e tecnico per lo sviluppo dell'app da dare al team di sviluppo. Questo deve avere indicazione delle funzionalità, come devono essere e dei dati.
+
+Il documento è in formato markdown e in italiano.
+
+Lo stack tecnologico deve essere:
+- NextJS
+- TailwindCSS
+- Database in NEON DB
