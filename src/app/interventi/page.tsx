@@ -38,7 +38,7 @@ export default function InterventiPage() {
         try {
             const res = await fetch("/api/interventi");
             const data = await res.json();
-            setInterventi(data);
+            setInterventi(Array.isArray(data) ? data : []);
         } catch (e) {
             console.error(e);
         } finally {

@@ -72,8 +72,8 @@ export default function ClienteDetailPage({
             ]);
             const cData = await cRes.json();
             const iData = await iRes.json();
-            setCliente(cData);
-            setInterventi(iData);
+            setCliente(cData?.id ? cData : null);
+            setInterventi(Array.isArray(iData) ? iData : []);
         } catch (e) {
             console.error(e);
         } finally {
